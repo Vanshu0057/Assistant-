@@ -1,0 +1,37 @@
+{
+  "custom_apps": {
+    "notepad": "notepad.exe",
+    "calculator": "calc.exe",
+    "paint": "mspaint.exe",
+    "cmd": "cmd.exe",
+    "terminal": "wt.exe",
+    "powershell": "powershell.exe",
+    "explorer": "explorer.exe",
+    "task manager": "taskmgr.exe",
+    "settings": "ms-settings:",
+    "chrome": "chrome",
+    "edge": "msedge",
+    "vscode": "code",
+    "vs code": "code"
+  },
+  "custom_websites": {
+    "youtube": "https://www.youtube.com",
+    "google": "https://www.google.com",
+    "gmail": "https://mail.google.com",
+    "github": "https://github.com",
+    "chatgpt": "https://chatgpt.com",
+    "gemini": "https://gemini.google.com",
+    "whatsapp": "https://web.whatsapp.com",
+    "maps": "https://maps.google.com",
+    "drive": "https://drive.google.com"
+  },
+  "custom_commands": {
+    "morning routine": {
+      "say": "Good morning! Opening your workspace and Chrome.",
+      "actions": [
+        {"type": "open_app", "target": "chrome"},
+        {"type": "open_url", "target": "https://mail.google.com"}
+      ]
+    }
+  }
+}
